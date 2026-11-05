@@ -1,0 +1,70 @@
+# skills
+
+Skills do Claude Code para decisões de growth e lifecycle: desenhar experimentos,
+testar planos contra falha, comparar caminhos por risco e upside, e fechar discussões
+numa decisão registrada.
+
+Foram escritas para quem toca growth ou CRM numa empresa B2C digital e usa o Claude Code
+no dia a dia. Cada skill funciona sozinha, sem configuração extra.
+
+## As skills
+
+| Skill | O que faz |
+|-------|-----------|
+| `experiment-design` | Transforma uma hipótese em texto livre num documento de experimento com métricas, amostra calculada, riscos e critério de decisão. |
+| `premortem` | Imagina que o plano já falhou e reconstrói como, para achar os riscos antes da execução. |
+| `triangulate` | Passa uma decisão por três lentes (conservador, otimizador, radical) e sintetiza uma recomendação com proteção e célula de teste. |
+| `crystallize` | Fecha uma discussão longa num bloco com decisão, justificativa, o que ficou de fora, próximos passos, responsável e prazo. |
+
+## Instalação
+
+Requer Node.js 22.20 ou mais recente.
+
+```bash
+npx skills add vleineker/skills
+```
+
+O comando pergunta quais skills instalar e para qual agente. Para instalar todas no
+Claude Code, em todos os seus projetos:
+
+```bash
+npx skills add vleineker/skills --skill '*' -a claude-code -g -y
+```
+
+Sem `-g`, as skills ficam só no projeto atual. Para ver a lista antes de instalar:
+
+```bash
+npx skills add vleineker/skills --list
+```
+
+## Como usar
+
+O Claude Code carrega uma skill quando o pedido combina com a descrição dela. Na prática,
+basta descrever o que você precisa:
+
+- "Quero testar uma régua de segunda compra com holdout. Quanto de amostra eu preciso?" → `experiment-design`
+- "Vamos lançar essa campanha de recompra na segunda. Faz um premortem." → `premortem`
+- "Vale subir o push de 2 para 3 por semana? Olha risco e upside." → `triangulate`
+- "A gente está há meia hora discutindo isso. Fecha a decisão." → `crystallize`
+
+Também dá para chamar pelo nome, com `/experiment-design`, `/premortem`, `/triangulate`
+ou `/crystallize`, seguido do contexto.
+
+As skills se complementam. Uma sequência comum numa decisão grande: `triangulate` para
+escolher o caminho, `premortem` para testar a escolha, `crystallize` para registrar a
+decisão e `experiment-design` para desenhar o teste que ela pede.
+
+Cada skill tem uma pasta `examples/` com casos completos de B2C (régua de e-mail,
+recompra, holdout na base, frequência de push). Os números dos exemplos são
+ilustrativos.
+
+## Licença
+
+MIT. Ver [LICENSE](LICENSE).
+
+## Autor
+
+Vitor Leineker — [vleineker.com](https://vleineker.com)
+
+Quem quiser esse método aplicado à própria base pode pedir o diagnóstico gratuito em
+<https://vleineker.com/#diagnostico>.
