@@ -16,6 +16,7 @@ no dia a dia. Cada skill funciona sozinha, sem configuração extra.
 | `premortem` | Imagina que o plano já falhou e reconstrói como, para achar os riscos antes da execução. |
 | `triangulate` | Passa uma decisão por três lentes (conservador, otimizador, radical) e sintetiza uma recomendação com proteção e célula de teste. |
 | `crystallize` | Fecha uma discussão longa num bloco com decisão, justificativa, o que ficou de fora, próximos passos, responsável e prazo. |
+| `growth-explainer` | Explica funil, jornada, teste A/B, ciclo de vida, régua de CRM ou árvore de métricas com visuais leves em vez de texto corrido, prontos para levar a um cliente ou time não técnico. |
 
 ## Instalação
 
@@ -47,9 +48,10 @@ basta descrever o que você precisa:
 - "Vamos lançar essa campanha de recompra na segunda. Faz um premortem." → `premortem`
 - "Vale subir o push de 2 para 3 por semana? Olha risco e upside." → `triangulate`
 - "A gente está há meia hora discutindo isso. Fecha a decisão." → `crystallize`
+- "Como eu explico esse teste A/B pro cliente, que não é técnico? Me mostra." → `growth-explainer`
 
-Também dá para chamar pelo nome, com `/experiment-design`, `/premortem`, `/triangulate`
-ou `/crystallize`, seguido do contexto.
+Também dá para chamar pelo nome, com `/experiment-design`, `/premortem`, `/triangulate`,
+`/crystallize` ou `/growth-explainer`, seguido do contexto.
 
 As skills se complementam. Uma sequência comum numa decisão grande: `triangulate` para
 escolher o caminho, `premortem` para testar a escolha, `crystallize` para registrar a

@@ -1,6 +1,6 @@
 # vleineker-skills
 
-Repo público (MIT) com cinco skills do Claude Code para decisões de growth e lifecycle: `issue-tree`, `experiment-design`, `premortem`, `triangulate` e `crystallize`. Instala com `npx skills add vleineker/skills`.
+Repo público (MIT) com seis skills do Claude Code para decisões de growth e lifecycle: `issue-tree`, `experiment-design`, `premortem`, `triangulate`, `crystallize` e `growth-explainer`. Instala com `npx skills add vleineker/skills`.
 
 ## Como roda e testa
 
