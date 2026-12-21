@@ -7,6 +7,9 @@ numa decisão registrada.
 Foram escritas para quem toca growth ou CRM numa empresa B2C digital e usa o Claude Code
 ou o Codex no dia a dia. Cada skill funciona sozinha, sem configuração extra.
 
+> Se alguma skill te poupou trabalho, deixe uma estrela no repo. É de graça e ajuda
+> outras pessoas de growth a encontrarem estas skills.
+
 ## As skills
 
 | Skill | O que faz |
