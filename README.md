@@ -39,6 +39,19 @@ Sem `-g`, as skills ficam só no projeto atual. Para ver a lista antes de instal
 npx skills add vleineker/skills --list
 ```
 
+Para instalar uma skill só, passe o nome dela:
+
+```bash
+npx skills add vleineker/skills --skill premortem -a claude-code -g
+```
+
+Sem Node, dá para copiar a pasta da skill direto para o Claude Code:
+
+```bash
+git clone https://github.com/vleineker/skills.git
+cp -r skills/skills/premortem ~/.claude/skills/
+```
+
 ## Como usar
 
 O Claude Code carrega uma skill quando o pedido combina com a descrição dela. Na prática,
