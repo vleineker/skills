@@ -3,6 +3,7 @@ name: growth-explainer
 description: Use quando alguém precisa entender ou explicar visualmente um tema de growth ou lifecycle (funil, jornada, teste A/B, leitura de resultado, ciclo de vida, régua de CRM, árvore de métricas), para si ou para levar a um cliente, à diretoria ou a um time não técnico. Acionar em pedidos como "me mostra", "desenha isso", "como eu explico isso pro cliente", "tem muito texto, mostra visualmente", "explica esse teste pra quem não é técnico". Para o documento completo de um experimento, use experiment-design.
 argument-hint: "[tema, ou vazio para o tema da conversa]"
 metadata:
+  version: "1.0.0"
   credits:
     skill: show-me
     author: Dex Horthy

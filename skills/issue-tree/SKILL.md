@@ -2,6 +2,8 @@
 name: issue-tree
 description: Use quando uma métrica piorou ou não cresce ("a retenção caiu", "o LTV não cresce", "o CAC subiu"), num diagnóstico de growth ou lifecycle, ou quando alguém pede para "quebrar", "destrinchar" ou "abrir em MECE" um problema. Quebra o problema numa árvore de hipóteses MECE, depois em opções de solução por alavanca (CRM, CRO, mídia paga), priorizadas com critério explícito (WSJF, RICE ou, sem causa confirmada, as medições). Para avaliar uma decisão já enquadrada, use triangulate; para fechar a escolha entre opções prontas, crystallize; para estressar um plano escolhido, premortem; para desenhar o teste de uma hipótese já escolhida, experiment-design.
 argument-hint: "<problema, ex.: a retenção de 30 dias caiu de 40% para 32%>"
+metadata:
+  version: "1.0.0"
 ---
 
 # Issue tree — Do "por quê?" ao "o que fazer primeiro"

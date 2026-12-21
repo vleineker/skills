@@ -2,6 +2,8 @@
 name: experiment-design
 description: Use quando alguém quer testar uma ideia de growth ou lifecycle e precisa de um desenho de experimento antes de rodar — A/B, holdout na base, piloto, teste de régua, de frequência, de oferta ou de canal. Acionar em pedidos como "quero testar X", "monta um A/B", "desenha um holdout", "como eu provo que essa régua funciona", "quanto de amostra preciso", "esse teste faz sentido?" ou quando uma hipótese aparece em texto livre sem métrica, amostra ou critério de decisão definidos.
 argument-hint: "<hipótese em texto livre: o que muda, em qual canal, para qual público>"
+metadata:
+  version: "1.0.0"
 ---
 
 # Experiment Design

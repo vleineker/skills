@@ -2,6 +2,8 @@
 name: triangulate
 description: Use antes de uma decisão estratégica de growth ou lifecycle em que a primeira resposta parece óbvia demais — mudança de frequência, ativação de canal, escolha de segmento, alocação de orçamento de incentivo, priorização de roadmap, ou um experimento com hipóteses concorrentes. Acionar quando alguém pede "triangula isso", "olha por outros ângulos", "qual o risco e qual o upside", "tô vendo só um lado", "vale a pena arriscar?" ou quando uma análise chega a uma recomendação sem ter considerado o pior cenário e a alternativa ousada.
 argument-hint: "[decisão ou análise a triangular]"
+metadata:
+  version: "1.0.0"
 ---
 
 # Triangulate — Três lentes antes de decidir
