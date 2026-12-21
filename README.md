@@ -1,11 +1,11 @@
 # skills
 
-Skills do Claude Code para decisões de growth e lifecycle: desenhar experimentos,
+Skills do Claude Code e do Codex para decisões de growth e lifecycle: desenhar experimentos,
 testar planos contra falha, comparar caminhos por risco e upside, e fechar discussões
 numa decisão registrada.
 
 Foram escritas para quem toca growth ou CRM numa empresa B2C digital e usa o Claude Code
-no dia a dia. Cada skill funciona sozinha, sem configuração extra.
+ou o Codex no dia a dia. Cada skill funciona sozinha, sem configuração extra.
 
 ## As skills
 
@@ -52,6 +52,9 @@ git clone https://github.com/vleineker/skills.git
 cp -r skills/skills/premortem ~/.claude/skills/
 ```
 
+No Codex, use `-a codex` no `npx skills add` ou copie a pasta para `~/.agents/skills/`.
+Cada skill traz um `agents/openai.yaml` com o nome e o pedido padrão que o Codex mostra.
+
 O README de cada skill traz o comando dela e o que tem dentro da pasta.
 
 ## Como usar
@@ -65,8 +68,9 @@ basta descrever o que você precisa:
 - "A gente está há meia hora discutindo isso. Fecha a decisão." → `crystallize`
 - "Como eu explico esse teste A/B pro cliente, que não é técnico? Me mostra." → `growth-explainer`
 
-Também dá para chamar pelo nome, com `/experiment-design`, `/premortem`, `/triangulate`,
-`/crystallize` ou `/growth-explainer`, seguido do contexto.
+Também dá para chamar pelo nome no Claude Code, com `/experiment-design`, `/premortem`, `/triangulate`,
+`/crystallize` ou `/growth-explainer`, seguido do contexto. No Codex, o mesmo nome com `$`
+na frente (`$premortem`).
 
 As skills se complementam. Uma sequência comum numa decisão grande: `triangulate` para
 escolher o caminho, `premortem` para testar a escolha, `crystallize` para registrar a

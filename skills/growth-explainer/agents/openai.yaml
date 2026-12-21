@@ -1,0 +1,4 @@
+interface:
+  display_name: "Growth explainer"
+  short_description: "Explique funil, teste A/B ou régua com visuais simples"
+  default_prompt: "Use $growth-explainer para me mostrar este tema de growth de um jeito visual, pronto para um cliente."

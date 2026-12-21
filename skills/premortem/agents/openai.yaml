@@ -1,0 +1,4 @@
+interface:
+  display_name: "Premortem"
+  short_description: "Ache os riscos do plano imaginando que ele já falhou"
+  default_prompt: "Use $premortem no plano que vamos executar e me diga como ele pode falhar."
