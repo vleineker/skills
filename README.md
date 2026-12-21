@@ -52,6 +52,8 @@ git clone https://github.com/vleineker/skills.git
 cp -r skills/skills/premortem ~/.claude/skills/
 ```
 
+O README de cada skill traz o comando dela e o que tem dentro da pasta.
+
 ## Como usar
 
 O Claude Code carrega uma skill quando o pedido combina com a descrição dela. Na prática,
