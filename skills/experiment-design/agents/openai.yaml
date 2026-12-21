@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experiment design"
+  short_description: "Transforme uma hipótese num documento de experimento com amostra"
+  default_prompt: "Use $experiment-design para desenhar o teste da minha hipótese, com amostra e critério de decisão."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crystallize"
+  short_description: "Feche uma discussão longa numa decisão registrada"
+  default_prompt: "Use $crystallize para fechar a decisão desta discussão, com próximos passos e responsável."

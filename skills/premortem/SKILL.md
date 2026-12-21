@@ -2,6 +2,8 @@
 name: premortem
 description: Use antes de executar um plano, campanha, lançamento ou experimento para encontrar os riscos que o otimismo do time esconde. Acionar quando alguém pede "premortem", "o que pode dar errado", "fura esse plano", "qual o pior cenário", "stress test", "tem algum buraco aqui?", ou quando um plano está prestes a ser aprovado sem que ninguém tenha listado como ele pode falhar.
 argument-hint: "<plano ou decisão a stress-testar>"
+metadata:
+  version: "1.0.0"
 ---
 
 # Premortem — Stress-test por falha imaginada

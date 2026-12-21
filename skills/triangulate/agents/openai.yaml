@@ -1,0 +1,4 @@
+interface:
+  display_name: "Triangulate"
+  short_description: "Passe uma decisão por três lentes antes de escolher"
+  default_prompt: "Use $triangulate nesta decisão: compare risco e upside e recomende um caminho."

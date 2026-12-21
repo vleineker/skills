@@ -2,6 +2,8 @@
 name: crystallize
 description: Use para fechar uma discussão longa com uma decisão registrada antes de executar — quando há 3 ou mais opções em aberto sem escolha clara, quando a conversa passou de uns 15 minutos sem convergir, ou logo depois de um brainstorm, antes de entrar em implementação. Acionar quando alguém diz "fecha isso", "cristaliza", "o que a gente decidiu afinal?", "vamos decidir", "estamos andando em círculo", ou quando o time está prestes a executar sem uma decisão explícita.
 argument-hint: "[contexto da decisão — opcional]"
+metadata:
+  version: "1.0.0"
 ---
 
 # Crystallize — Fechar a discussão numa decisão

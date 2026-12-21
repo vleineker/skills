@@ -1,0 +1,4 @@
+interface:
+  display_name: "Issue tree"
+  short_description: "Quebre uma métrica que piorou em hipóteses MECE e prioridades"
+  default_prompt: "Use $issue-tree para abrir em MECE a métrica que piorou e me dizer por onde começar."
