@@ -11,12 +11,12 @@ no dia a dia. Cada skill funciona sozinha, sem configuração extra.
 
 | Skill | O que faz |
 |-------|-----------|
-| `issue-tree` | Quebra uma métrica que piorou numa árvore de hipóteses MECE, abre soluções por alavanca (CRM, CRO, mídia paga) e prioriza com critério explícito. |
-| `experiment-design` | Transforma uma hipótese em texto livre num documento de experimento com métricas, amostra calculada, riscos e critério de decisão. |
-| `premortem` | Imagina que o plano já falhou e reconstrói como, para achar os riscos antes da execução. |
-| `triangulate` | Passa uma decisão por três lentes (conservador, otimizador, radical) e sintetiza uma recomendação com proteção e célula de teste. |
-| `crystallize` | Fecha uma discussão longa num bloco com decisão, justificativa, o que ficou de fora, próximos passos, responsável e prazo. |
-| `growth-explainer` | Explica funil, jornada, teste A/B, ciclo de vida, régua de CRM ou árvore de métricas com visuais leves em vez de texto corrido, prontos para levar a um cliente ou time não técnico. |
+| [`issue-tree`](./skills/issue-tree) | Quebra uma métrica que piorou numa árvore de hipóteses MECE, abre soluções por alavanca (CRM, CRO, mídia paga) e prioriza com critério explícito. |
+| [`experiment-design`](./skills/experiment-design) | Transforma uma hipótese em texto livre num documento de experimento com métricas, amostra calculada, riscos e critério de decisão. |
+| [`premortem`](./skills/premortem) | Imagina que o plano já falhou e reconstrói como, para achar os riscos antes da execução. |
+| [`triangulate`](./skills/triangulate) | Passa uma decisão por três lentes (conservador, otimizador, radical) e sintetiza uma recomendação com proteção e célula de teste. |
+| [`crystallize`](./skills/crystallize) | Fecha uma discussão longa num bloco com decisão, justificativa, o que ficou de fora, próximos passos, responsável e prazo. |
+| [`growth-explainer`](./skills/growth-explainer) | Explica funil, jornada, teste A/B, ciclo de vida, régua de CRM ou árvore de métricas com visuais leves em vez de texto corrido, prontos para levar a um cliente ou time não técnico. |
 
 ## Instalação
 
