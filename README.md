@@ -87,7 +87,10 @@ ilustrativos.
 
 ## Licença
 
-MIT. Ver [LICENSE](LICENSE).
+As skills estão sob a licença MIT. Ver [LICENSE](LICENSE).
+
+O nome vleineker e a gralha-azul, inclusive a imagem `assets/banner.png`, ficam fora dessa
+licença. Para usar, veja os Termos de uso em [vleineker.com/termos](https://vleineker.com/termos).
 
 ## Autor
 
