@@ -1,5 +1,7 @@
 # skills
 
+![Gralha-azul em cima de um notebook, de olho num bug laranja na tela, ao lado do nome skills](./assets/banner.png)
+
 Skills do Claude Code e do Codex para decisões de growth e lifecycle: desenhar experimentos,
 testar planos contra falha, comparar caminhos por risco e upside, e fechar discussões
 numa decisão registrada.
